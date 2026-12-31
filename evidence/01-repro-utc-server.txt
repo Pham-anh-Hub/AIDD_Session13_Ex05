@@ -1,0 +1,5 @@
+﻿=== Repro on server with TZ=UTC ===
+Server UTC time: 2026-12-31 02:56 UTC
+Vietnam time (UTC+7): 2026-12-31 09:56 +07:00
+Booking (already passed in VN 1h ago): 2026-12-31 08:56-09:26
+PATCH /api/bookings/4/cancel -> HTTP 200: {"ok":true,"id":4,"status":"cancelled","cancelledIds":[4]}
